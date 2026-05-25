@@ -1,14 +1,14 @@
 # REMAX Argentina - Herramientas y Recursos
 
-Este repositorio contiene recursos y herramientas utiles para el equipo de REMAX Argentina.
+Este repositorio contiene recursos y herramientas útiles para el equipo de REMAX Argentina.
 
 ## Contenido
 
 - Plantillas de documentos
-- Scripts de automatizacion
-- Guias de trabajo
+- Scripts de automatización
+- Guías de trabajo
 
-## Como usar
+## Cómo usar
 
 1. Clonar el repositorio
 2. Seguir las instrucciones de cada carpeta
